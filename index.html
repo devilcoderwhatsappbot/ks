@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KS - Kumara Supermarket</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader">
+            <svg viewBox="0 0 200 200" class="loader-svg">
+                <path class="draw-star" d="M100,10 L125,75 L195,75 L135,115 L155,185 L100,140 L45,185 L65,115 L5,75 L75,75 Z" />
+                <text x="100" y="140" class="draw-ks" text-anchor="middle">KS</text>
+            </svg>
+            <h3 data-en="Welcome to Premium Shopping..." data-si="සුපිරි වෙළඳ අත්දැකීමකට සාදරයෙන් පිළිගනිමු...">Welcome to Premium Shopping...</h3>
+        </div>
+    </div>
+
+    <button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 data-en="Your Cart" data-si="ඔබේ කරත්තය">Your Cart</h3>
+            <button id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-body">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-basket"></i>
+                <p data-en="Your cart is empty" data-si="කරත්තය හිස්ය">Your cart is empty</p>
+                <button class="btn btn-gold" id="startShopping" data-en="Start Shopping" data-si="මිලදී ගැනීම් අරඹන්න">Start Shopping</button>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total"><span data-en="Total:" data-si="එකතුව:">Total:</span> <span>Rs. 0.00</span></div>
+            <button class="btn btn-gradient" style="width: 100%;" data-en="Checkout" data-si="ගෙවීම් කරන්න">Checkout</button>
+        </div>
+    </div>
+
+    <div class="top-bar">
+        <div class="top-info">
+            <i class="fas fa-map-marker-alt"></i> <span data-en="Radampola Road, Walasgala" data-si="රදම්පොළ පාර, වලස්ගල">Radampola Road, Walasgala</span> | 
+            <i class="fas fa-clock"></i> <span data-en="Open Daily: 8 AM - 10 PM" data-si="විවෘතයි: පෙ.ව 8 - ප.ව 10">Open Daily: 8 AM - 10 PM</span>
+        </div>
+        <div class="top-links">
+            <a href="#careers" data-en="Careers" data-si="රැකියා අවස්ථා">Careers</a>
+            <a href="#feedback" data-en="Feedback" data-si="ප්‍රතිචාර">Feedback</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo ks-nav-logo">
+            <svg viewBox="0 0 200 200" width="55" height="55">
+                <path d="M100,10 L125,75 L195,75 L135,115 L155,185 L100,140 L45,185 L65,115 L5,75 L75,75 Z" fill="#e74c3c" stroke="#111" stroke-width="4"/>
+                <text x="100" y="145" font-family="'Times New Roman', serif" font-weight="900" font-style="italic" font-size="80" text-anchor="middle" fill="#f1c40f" stroke="#111" stroke-width="3">KS</text>
+            </svg>
+            <span class="logo-text" data-en="Kumara Super" data-si="කුමාර සුපර්">Kumara Super</span>
+        </div>
+        
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search..." data-placeholder-en="Search products, brands..." data-placeholder-si="භාණ්ඩ සොයන්න...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home" data-en="Home" data-si="මුල් පිටුව">Home</a></li>
+            <li><a href="#offers" data-en="Offers" data-si="දීමනා">Offers</a></li>
+            <li><a href="#loyalty" data-en="Loyalty" data-si="ලෝයල්ටි">Loyalty</a></li>
+            <li><a href="#quality" data-en="Standards" data-si="ප්‍රමිතීන්">Standards</a></li>
+            <li><a href="#contact" data-en="Contact" data-si="අමතන්න">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <button id="lang-btn" class="icon-btn lang-toggle">EN</button>
+            <button id="theme-toggle" class="icon-btn"><i class="fas fa-sun"></i></button>
+            <div class="cart-icon" id="openCart">
+                <i class="fas fa-shopping-basket"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <button id="mobile-menu-btn" class="icon-btn mobile-menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content reveal fade-up">
+            <span class="badge-gold" data-en="Premium Supermarket" data-si="විශ්වාසනීය සුපිරි වෙළඳසැල">Premium Supermarket</span>
+            <h1 data-en="Freshness & Quality You Can" data-si="ඔබට විශ්වාස කළ හැකි නැවුම් බව සහ">Freshness & Quality You Can <br><span data-en="Trust" data-si="ප්‍රමිතිය">Trust</span></h1>
+            <p data-en="Experience Walasgala's finest grocery shopping with unbeatable offers and rewards." data-si="වලස්ගල හොඳම ප්‍රමිතියේ භාණ්ඩ, විශේෂ වට්ටම් සහ දීමනා සමඟින් ලබාගන්න.">Experience Walasgala's finest grocery shopping with unbeatable offers and rewards.</p>
+            <div class="hero-btns">
+                <a href="#offers" class="btn btn-gradient" data-en="Explore Offers" data-si="දීමනා බලන්න">Explore Offers</a>
+                <a href="#contact" class="btn btn-outline" data-en="Store Location" data-si="වෙළඳසැල සොයන්න">Store Location</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="offers" class="offers-section section-padding bg-darker">
+        <div class="section-title reveal fade-up">
+            <h2 data-en="Exclusive" data-si="විශේෂ">Exclusive <span data-en="Deals & Offers" data-si="වට්ටම් සහ දීමනා">Deals & Offers</span></h2>
+            <p data-en="Save more with our daily, weekly, and bank promotions." data-si="අපගේ දෛනික, සතිපතා සහ බැංකු දීමනා මගින් වැඩිපුර ඉතිරි කරගන්න.">Save more with our daily, weekly, and bank promotions.</p>
+        </div>
+
+        <h3 class="sub-title reveal fade-up" data-en="Weekly Mega Deals" data-si="සතිපතා විශේෂ දීමනා">Weekly Mega Deals</h3>
+        <div class="grid-3 reveal zoom-in">
+            <div class="deal-card">
+                <div class="deal-badge">20% OFF</div>
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=500" alt="Groceries">
+                <div class="deal-info">
+                    <h4 data-en="Fresh Vegetables" data-si="නැවුම් එළවළු">Fresh Vegetables</h4>
+                    <p data-en="Valid till Sunday" data-si="ඉරිදා දක්වා වලංගුයි">Valid till Sunday</p>
+                </div>
+            </div>
+            <div class="deal-card">
+                <div class="deal-badge" style="background:var(--secondary); color:#111;">BUY 1 GET 1</div>
+                <img src="https://cdn.pixabay.com/photo/2024/02/28/10/51/ai-generated-8601783_1280.jpg" alt="Dairy">
+                <div class="deal-info">
+                    <h4 data-en="Selected Dairy Products" data-si="තෝරාගත් කිරි ආහාර">Selected Dairy Products</h4>
+                    <p data-en="Limited Stock" data-si="සීමිත තොගයක් පමණයි">Limited Stock</p>
+                </div>
+            </div>
+            <div class="deal-card">
+                <div class="deal-badge">BUNDLE</div>
+                <img src="https://cdn.pixabay.com/photo/2024/07/08/16/28/ai-generated-8881560_960_720.jpg" alt="Household">
+                <div class="deal-info">
+                    <h4 data-en="Family Care Bundle" data-si="පවුලේ ගෘහ භාණ්ඩ පැකේජය">Family Care Bundle</h4>
+                    <p data-en="Save Rs. 500" data-si="රු. 500ක් ඉතිරි කරගන්න">Save Rs. 500</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="sub-title reveal fade-up" style="margin-top:50px;" data-en="Credit Card Offers" data-si="ක්‍රෙඩිට් කාඩ් දීමනා">Credit Card Offers</h3>
+        <div class="bank-offers grid-4 reveal slide-up">
+            <div class="bank-card">
+                <i class="fas fa-credit-card"></i>
+                <h4 data-en="Commercial Bank" data-si="කොමර්ෂල් බැංකුව">Commercial Bank</h4>
+                <p data-en="25% Off on Fridays" data-si="සිකුරාදා දිනවල 25%ක වට්ටමක්">25% Off on Fridays</p>
+            </div>
+            <div class="bank-card">
+                <i class="fas fa-credit-card"></i>
+                <h4 data-en="BOC Cards" data-si="ලංකා බැංකුව">BOC Cards</h4>
+                <p data-en="20% Off on Weekends" data-si="සති අන්තයේ 20%ක වට්ටමක්">20% Off on Weekends</p>
+            </div>
+            <div class="bank-card">
+                <i class="fas fa-credit-card"></i>
+                <h4 data-en="HNB Credit" data-si="හැටන් නැෂනල් බැංකුව">HNB Credit</h4>
+                <p data-en="15% Off Everyday" data-si="සෑම දිනකම 15%ක වට්ටමක්">15% Off Everyday</p>
+            </div>
+            <div class="bank-card">
+                <i class="fas fa-credit-card"></i>
+                <h4 data-en="Sampath Bank" data-si="සම්පත් බැංකුව">Sampath Bank</h4>
+                <p data-en="30% Off for Fresh Produce" data-si="නැවුම් එළවළු සඳහා 30%ක්">30% Off for Fresh Produce</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="quality" class="services section-padding">
+        <div class="section-title reveal fade-up">
+            <h2 data-en="Our" data-si="අපගේ">Our <span data-en="Quality & Services" data-si="ප්‍රමිතිය සහ සේවාවන්">Quality & Services</span></h2>
+        </div>
+        <div class="grid-4 reveal slide-up">
+            <div class="service-card"><i class="fas fa-award"></i><h3 data-en="Premium Quality" data-si="උසස් ප්‍රමිතිය">Premium Quality</h3><p data-en="100% Quality assured products." data-si="100%ක් ප්‍රමිතිය තහවුරු කළ භාණ්ඩ.">100% Quality assured products.</p></div>
+            <div class="service-card"><i class="fas fa-shipping-fast"></i><h3 data-en="Doorstep Delivery" data-si="නිවසටම ගෙනවිත් දීම">Doorstep Delivery</h3><p data-en="Fast delivery within Walasgala." data-si="වලස්ගල ප්‍රදේශයට කඩිනම් බෙදාහැරීම.">Fast delivery within Walasgala.</p></div>
+            <div class="service-card"><i class="fas fa-box-open"></i><h3 data-en="Bulk Orders" data-si="තොග ඇණවුම්">Bulk Orders</h3><p data-en="Special rates for events & wholesale." data-si="උත්සව සඳහා විශේෂ මිල ගණන්.">Special rates for events & wholesale.</p></div>
+            <div class="service-card"><i class="fas fa-headset"></i><h3 data-en="Customer Support" data-si="පාරිභෝගික සහාය">Customer Support</h3><p data-en="Dedicated support team 24/7." data-si="ඔබගේ ගැටළු සඳහා පැය 24 පුරා සහාය.">Dedicated support team 24/7.</p></div>
+        </div>
+    </section>
+
+    <section id="loyalty" class="loyalty-banner reveal fade-up">
+        <div class="loyalty-content">
+            <h2 data-en="KS Rewards" data-si="KS රිවෝර්ඩ්ස්">KS Rewards <span data-en="Program" data-si="වැඩසටහන">Program</span></h2>
+            <p data-en="Earn points every time you shop! Rs. 100 = 1 Point. Redeem points for free groceries, special gifts, and exclusive member discounts." data-si="ඔබගේ සෑම මිලදී ගැනීමකටම ලකුණු හිමිවේ! රු.100ක් = ලකුණු 1යි. මෙම ලකුණු මගින් නොමිලේ භාණ්ඩ සහ විශේෂ වට්ටම් ලබාගන්න.">Earn points every time you shop! Rs. 100 = 1 Point. Redeem points for free groceries, special gifts, and exclusive member discounts.</p>
+            <div class="points-info">
+                <div><i class="fas fa-star"></i> <span data-en="Silver Member" data-si="සිල්වර් සාමාජික">Silver Member</span></div>
+                <div><i class="fas fa-crown"></i> <span data-en="Gold Member" data-si="ගෝල්ඩ් සාමාජික">Gold Member</span></div>
+            </div>
+            <button class="btn btn-gold" data-en="Register Now" data-si="දැන්ම ලියාපදිංචි වන්න">Register Now</button>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500" alt="Loyalty Card" class="loyalty-img">
+    </section>
+
+    <section id="about" class="about section-padding bg-main">
+            <div class="section-title reveal fade-up">
+            <h2><span data-en="Store" data-si="අපි">About</span> <span style="color:var(--text-dark);" data-en="Gallery" data-si="ගැන">US</span></h2>
+        </div>
+        <div class="grid-2 align-center reveal slide-in-right">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800" alt="Supermarket View">
+            </div>
+            <div class="about-content">
+                <!-- <h2><span data-en="About" data-si="අප">About</span> <span style="color:var(--secondary);" data-en="Us" data-si="ගැන">Us</span></h2> -->
+                <p data-en="We started our journey to provide the best quality goods to the people of Walasgala. Today, Kumara Super stands as a symbol of trust, quality, and affordability in the community." data-si="වලස්ගල ප්‍රදේශයට හොඳම ප්‍රමිතියේ භාණ්ඩ සැපයීමේ අරමුණින් අප ගමන ආරම්භ කළා. අද කුමාර සුපර් යනු විශ්වාසය, ප්‍රමිතිය සහ සාධාරණ මිලෙහි සලකුණයි.">We started our journey to provide the best quality goods to the people of Walasgala. Today, Kumara Super stands as a symbol of trust, quality, and affordability.</p>
+                <div class="owner-note">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150" alt="Owner" class="owner-img">
+                    <div class="owner-text">
+                        <p class="quote" data-en="Our mission is to treat every customer like family. We ensure that every product on our shelves meets the highest standards." data-si="සෑම පාරිභෝගිකයෙකුටම අපේම පවුලේ කෙනෙකුට මෙන් සැලකීම අපගේ මෙහෙවරයි. අපගේ ප්‍රමිතිය සැමවිටම ඉහළින්ම තබා ගැනීමට අප වග බලා ගන්නවා.">"Our mission is to treat every customer like family. We ensure the highest standards."</p>
+                        <h4 style="color: var(--secondary);">Mr. Kumara</h4>
+                        <span data-en="Founder & CEO" data-si="නිර්මාතෘ සහ ප්‍රධාන විධායක">Founder & CEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery section-padding bg-darker">
+        <div class="section-title reveal fade-up">
+            <h2><span data-en="Store" data-si="වෙළඳසැල">Store</span> <span style="color:var(--text-dark);" data-en="Gallery" data-si="ඡායාරූප">Gallery</span></h2>
+        </div>
+        <div class="grid-3 reveal zoom-in">
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=600" class="gallery-img">
+            <img src="https://images.unsplash.com/photo-1534723452862-4c874018d66d?w=600" class="gallery-img">
+            <img src="https://plus.unsplash.com/premium_photo-1683122048069-82767a8ea9c1?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="gallery-img">
+        </div>
+    </section>
+
+
+
+
+    <section class="mixed-section section-padding bg-darker">
+        <div class="section-title reveal fade-up">
+            <h2 data-en="Trusted By" data-si="විශ්වාසය දිනාගත්">Trusted By <span data-en="Thousands" data-si="දහස් ගණනක්">Thousands</span></h2>
+        </div>
+        <div class="brands-marquee reveal fade-up">
+            <div class="brands-track">
+                <i class="fab fa-aws brand-icon"></i><i class="fab fa-apple brand-icon"></i>
+                <i class="fas fa-coffee brand-icon"></i><i class="fas fa-cookie-bite brand-icon"></i>
+                <i class="fas fa-seedling brand-icon"></i><i class="fas fa-wine-bottle brand-icon"></i>
+            </div>
+        </div>
+        <div class="grid-3 reveal slide-up" style="margin-top: 50px;">
+            <div class="test-card"><i class="fas fa-quote-left"></i><p data-en="Best supermarket in Walasgala! The freshness is unmatched." data-si="වලස්ගල හොඳම සුපිරි වෙළඳසැල! නැවුම් බව අතින් ඉහළම තැනක තියෙනවා.">Best supermarket in Walasgala! The freshness is unmatched.</p><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><h4 data-en="- Nimal Perera" data-si="- නිමල් පෙරේරා">- Nimal Perera</h4></div>
+            <div class="test-card"><i class="fas fa-quote-left"></i><p data-en="I always save huge amounts with their bank card offers!" data-si="බැංකු කාඩ්පත් දීමනා හරහා මම ගොඩක් මුදල් ඉතිරි කරගන්නවා.">I always save huge amounts with their bank card offers!</p><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><h4 data-en="- Sunethra Silva" data-si="- සුනේත්‍රා සිල්වා">- Sunethra Silva</h4></div>
+            <div class="test-card"><i class="fas fa-quote-left"></i><p data-en="Their loyalty points system is highly rewarding and easy to use." data-si="ඔවුන්ගේ ලෝයල්ටි ලකුණු ක්‍රමය ඉතාමත් වාසිදායකයි වගේම පහසුයි.">Their loyalty points system is highly rewarding and easy to use.</p><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><h4 data-en="- Kasun Jayawardena" data-si="- කසුන් ජයවර්ධන">- Kasun Jayawardena</h4></div>
+        </div>
+    </section>
+
+    <section id="feedback" class="feedback-careers section-padding">
+        <div class="grid-2 reveal slide-in-left">
+            <div class="form-container">
+                <h2 data-en="Leave a" data-si="ඔබේ">Leave a <span data-en="Feedback" data-si="අදහස දක්වන්න">Feedback</span></h2>
+                <p data-en="We value your opinion to improve our standards." data-si="අපගේ සේවාවන් තවදුරටත් දියුණු කිරීමට ඔබගේ අදහස් වැදගත් වේ.">We value your opinion to improve our standards.</p>
+                <form class="custom-form" id="feedbackForm">
+                    <input type="text" placeholder="Your Name" data-placeholder-en="Your Name" data-placeholder-si="ඔබගේ නම" required>
+                    <input type="email" placeholder="Email Address" data-placeholder-en="Email Address" data-placeholder-si="ඊමේල් ලිපිනය" required>
+                    <textarea rows="4" placeholder="Your Message..." data-placeholder-en="Your Message..." data-placeholder-si="ඔබගේ පණිවිඩය..." required></textarea>
+                    <button type="submit" class="btn btn-gradient" data-en="Submit Feedback" data-si="යොමු කරන්න">Submit Feedback</button>
+                </form>
+            </div>
+            <div class="careers-box" id="careers">
+                <i class="fas fa-users-cog"></i>
+                <h2 data-en="Join Our" data-si="අප හා">Join Our <span data-en="Team" data-si="එක්වන්න">Team</span></h2>
+                <p data-en="Looking for a rewarding career? KS is constantly expanding. Send us your CV and become a part of the Kumara Super family." data-si="ඔබත් රැකියාවක් සොයනවාද? කුමාර සුපර් පවුලට එක්වීමට ඔබගේ අයදුම්පත අප වෙත එවන්න.">Looking for a rewarding career? KS is constantly expanding. Send us your CV and become a part of the Kumara Super family.</p>
+                <button class="btn btn-outline" data-en="View Openings" data-si="රැකියා අවස්ථා බලන්න">View Openings</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="locator section-padding bg-darker">
+        <div class="grid-2 reveal fade-up">
+            <div class="contact-info">
+                <h2 data-en="Contact" data-si="අමතන්න">Contact <span data-en="Details" data-si="විස්තර">Details</span></h2>
+                <ul class="info-list">
+                    <li><i class="fas fa-map-marker-alt"></i> <span data-en="Radampola Road, Walasgala, Sri Lanka" data-si="රදම්පොළ පාර, වලස්ගල, ශ්‍රී ලංකාව">Radampola Road, Walasgala, Sri Lanka</span></li>
+                    <li><i class="fas fa-phone-alt"></i> +94 77 XXX XXXX</li>
+                    <li><i class="fas fa-envelope"></i> info@kumarasuper.com</li>
+                    <li><i class="fas fa-clock"></i> <span data-en="Mon - Sun: 8:00 AM - 10:00 PM" data-si="සඳුදා - ඉරිදා : පෙ.ව 8 - ප.ව 10">Mon - Sun: 8:00 AM - 10:00 PM</span></li>
+                </ul>
+                <div class="newsletter">
+                    <h4 data-en="Subscribe for Offers" data-si="දීමනා දැනගැනීමට එකතු වන්න">Subscribe for Offers</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" data-placeholder-en="Your Email Address" data-placeholder-si="ඔබගේ ඊමේල් ලිපිනය" required>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a><a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://maps.google.com/maps?q=Walasgala,Sri%20Lanka&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="350" style="border:0; border-radius: 15px; box-shadow: var(--shadow);" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p data-en="© 2026 KS - Kumara Supermarket. Designed for Excellence. All Rights Reserved." data-si="© 2026 කුමාර සුපර් වෙළඳසැල. සියලුම හිමිකම් ඇවිරිණි.">© 2026 KS - Kumara Supermarket. Designed for Excellence. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
